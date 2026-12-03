@@ -27,3 +27,10 @@ export * from "./monitor/online";
 
 // 代码生成模块
 export * from "./tool/gen";
+// 琴谱模块
+export * from "./piano/score";
+
+// // manage 模块
+export * from "./manage/region";
+export * from "./manage/partner";
+export * from "./manage/node";
